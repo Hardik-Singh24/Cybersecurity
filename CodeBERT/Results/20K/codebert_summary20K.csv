@@ -1,0 +1,2 @@
+avg_accuracy,avg_precision,avg_recall,avg_f1,avg_mcc,total_training_time_seconds,total_training_time_minutes,total_samples,train_samples,test_samples,epochs,batch_size,seed,kfold,max length
+0.810125,0.9060884770858881,0.6973750000000001,0.7809826839844145,0.6425958727518295,11336.658425331116,188.94430708885193,20000,16000,4000,3,4,42,2,128

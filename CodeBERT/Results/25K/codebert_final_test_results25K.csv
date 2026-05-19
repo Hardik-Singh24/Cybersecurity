@@ -1,0 +1,2 @@
+test_accuracy,test_precision,test_recall,test_f1,test_mcc,test_loss,final_training_time_seconds,final_training_time_minutes,total_samples,train_samples,test_samples,epochs,batch_size,seed,kfold,max length
+0.5,0.5,1.0,0.6666666666666666,0.0,0.6931511163711548,10804.2541949749,180.07090324958165,25000,20000,5000,3,4,42,2,128
