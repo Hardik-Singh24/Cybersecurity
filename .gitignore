@@ -1,0 +1,24 @@
+# Datasets and generated samples (too large for git; see README)
+Data/
+*.json
+
+# Model checkpoints and training output
+results/
+outputs/
+checkpoints/
+*.bin
+*.safetensors
+*.pt
+checkpoint_results.csv
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
